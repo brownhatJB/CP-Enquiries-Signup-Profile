@@ -13,6 +13,10 @@
 		<name>CustomObject</name>
 	</types>
 	<types>
+		<members>Lead.Lead_Portal_Fields</members>
+		<name>FieldSet</name>
+	</types>
+	<types>
 		<members>Account_and_Leads_Mapping_Flow_for_Community_User</members>
 		<name>Flow</name>
 	</types>
