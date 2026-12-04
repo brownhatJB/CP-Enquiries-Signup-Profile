@@ -7,6 +7,10 @@
 		<name>ApexClass</name>
 	</types>
 	<types>
+		<members>OTP_Verification__c</members>
+		<name>CustomObject</name>
+	</types>
+	<types>
 		<members>cpLoginPage</members>
 		<members>cpSignupPage</members>
 		<name>LightningComponentBundle</name>
