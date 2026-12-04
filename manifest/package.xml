@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
 	<types>
+		<members>CpCTALeadController</members>
 		<members>CpLoginController</members>
 		<members>OTPGenerationService</members>
 		<members>OTPGenerationServiceTest</members>
+		<members>cpLeadFieldSetController</members>
 		<name>ApexClass</name>
 	</types>
 	<types>
@@ -15,6 +17,7 @@
 		<name>Flow</name>
 	</types>
 	<types>
+		<members>cpCreateLeadModal</members>
 		<members>cpLoginPage</members>
 		<members>cpSignupPage</members>
 		<name>LightningComponentBundle</name>
