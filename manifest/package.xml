@@ -11,6 +11,10 @@
 		<name>CustomObject</name>
 	</types>
 	<types>
+		<members>Account_and_Leads_Mapping_Flow_for_Community_User</members>
+		<name>Flow</name>
+	</types>
+	<types>
 		<members>cpLoginPage</members>
 		<members>cpSignupPage</members>
 		<name>LightningComponentBundle</name>
